@@ -1,0 +1,4 @@
+.pixel-bus{position:absolute;z-index:6;left:46%;bottom:1.5%;width:min(36vw,620px);height:auto;image-rendering:pixelated;filter:drop-shadow(6px 6px rgba(52,37,28,.32));transform:translateX(-50%)}
+.reference-home.departing .pixel-bus{animation:realBusDrive 1.55s cubic-bezier(.25,.65,.4,1) forwards}.reference-home.departing .home-overlay{animation:fadeOut .45s .72s forwards}
+@keyframes realBusDrive{0%{left:46%}12%{transform:translateX(-50%) translateY(-3px)}24%{transform:translateX(-50%) translateY(0)}100%{left:135%;transform:translateX(-50%)}}
+@media(max-width:820px){.pixel-bus{bottom:3%;width:58vw}}
